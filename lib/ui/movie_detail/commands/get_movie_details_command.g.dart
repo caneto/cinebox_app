@@ -6,13 +6,16 @@ part of 'get_movie_details_command.dart';
 // RiverpodGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
+// ignore_for_file: type=lint, type=warning
+
 @ProviderFor(GetMovieDetailsCommand)
-const getMovieDetailsCommandProvider = GetMovieDetailsCommandProvider._();
+final getMovieDetailsCommandProvider = GetMovieDetailsCommandProvider._();
 
 final class GetMovieDetailsCommandProvider
     extends
         $NotifierProvider<GetMovieDetailsCommand, AsyncValue<MovieDetail?>> {
-  const GetMovieDetailsCommandProvider._()
+  GetMovieDetailsCommandProvider._()
     : super(
         from: null,
         argument: null,
@@ -47,8 +50,7 @@ abstract class _$GetMovieDetailsCommand
   AsyncValue<MovieDetail?> build();
   @$mustCallSuper
   @override
-  void runBuild() {
-    final created = build();
+  WhenComplete runBuild() {
     final ref =
         this.ref as $Ref<AsyncValue<MovieDetail?>, AsyncValue<MovieDetail?>>;
     final element =
@@ -59,9 +61,6 @@ abstract class _$GetMovieDetailsCommand
               Object?,
               Object?
             >;
-    element.handleValue(ref, created);
+    return element.handleCreate(ref, build);
   }
 }
-
-// ignore_for_file: type=lint
-// ignore_for_file: subtype_of_sealed_class, invalid_use_of_internal_member, invalid_use_of_visible_for_testing_member, deprecated_member_use_from_same_package

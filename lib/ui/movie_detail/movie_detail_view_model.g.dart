@@ -6,8 +6,11 @@ part of 'movie_detail_view_model.dart';
 // RiverpodGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
+// ignore_for_file: type=lint, type=warning
+
 @ProviderFor(movieDetailViewModel)
-const movieDetailViewModelProvider = MovieDetailViewModelProvider._();
+final movieDetailViewModelProvider = MovieDetailViewModelProvider._();
 
 final class MovieDetailViewModelProvider
     extends
@@ -17,7 +20,7 @@ final class MovieDetailViewModelProvider
           MovieDetailViewModel
         >
     with $Provider<MovieDetailViewModel> {
-  const MovieDetailViewModelProvider._()
+  MovieDetailViewModelProvider._()
     : super(
         from: null,
         argument: null,
@@ -53,6 +56,3 @@ final class MovieDetailViewModelProvider
 
 String _$movieDetailViewModelHash() =>
     r'0c17742f448168331f41333143606f3a9bdb55fa';
-
-// ignore_for_file: type=lint
-// ignore_for_file: subtype_of_sealed_class, invalid_use_of_internal_member, invalid_use_of_visible_for_testing_member, deprecated_member_use_from_same_package

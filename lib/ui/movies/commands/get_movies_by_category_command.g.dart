@@ -6,8 +6,11 @@ part of 'get_movies_by_category_command.dart';
 // RiverpodGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
+// ignore_for_file: type=lint, type=warning
+
 @ProviderFor(GetMoviesByCategoryCommand)
-const getMoviesByCategoryCommandProvider =
+final getMoviesByCategoryCommandProvider =
     GetMoviesByCategoryCommandProvider._();
 
 final class GetMoviesByCategoryCommandProvider
@@ -16,7 +19,7 @@ final class GetMoviesByCategoryCommandProvider
           GetMoviesByCategoryCommand,
           AsyncValue<MoviesByCategory?>
         > {
-  const GetMoviesByCategoryCommandProvider._()
+  GetMoviesByCategoryCommandProvider._()
     : super(
         from: null,
         argument: null,
@@ -53,8 +56,7 @@ abstract class _$GetMoviesByCategoryCommand
   AsyncValue<MoviesByCategory?> build();
   @$mustCallSuper
   @override
-  void runBuild() {
-    final created = build();
+  WhenComplete runBuild() {
     final ref =
         this.ref
             as $Ref<
@@ -72,9 +74,6 @@ abstract class _$GetMoviesByCategoryCommand
               Object?,
               Object?
             >;
-    element.handleValue(ref, created);
+    return element.handleCreate(ref, build);
   }
 }
-
-// ignore_for_file: type=lint
-// ignore_for_file: subtype_of_sealed_class, invalid_use_of_internal_member, invalid_use_of_visible_for_testing_member, deprecated_member_use_from_same_package

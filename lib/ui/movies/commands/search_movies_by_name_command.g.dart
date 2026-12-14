@@ -6,13 +6,16 @@ part of 'search_movies_by_name_command.dart';
 // RiverpodGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
+// ignore_for_file: type=lint, type=warning
+
 @ProviderFor(SearchMoviesByNameCommand)
-const searchMoviesByNameCommandProvider = SearchMoviesByNameCommandProvider._();
+final searchMoviesByNameCommandProvider = SearchMoviesByNameCommandProvider._();
 
 final class SearchMoviesByNameCommandProvider
     extends
         $NotifierProvider<SearchMoviesByNameCommand, AsyncValue<List<Movie>>> {
-  const SearchMoviesByNameCommandProvider._()
+  SearchMoviesByNameCommandProvider._()
     : super(
         from: null,
         argument: null,
@@ -47,8 +50,7 @@ abstract class _$SearchMoviesByNameCommand
   AsyncValue<List<Movie>> build();
   @$mustCallSuper
   @override
-  void runBuild() {
-    final created = build();
+  WhenComplete runBuild() {
     final ref =
         this.ref as $Ref<AsyncValue<List<Movie>>, AsyncValue<List<Movie>>>;
     final element =
@@ -59,9 +61,6 @@ abstract class _$SearchMoviesByNameCommand
               Object?,
               Object?
             >;
-    element.handleValue(ref, created);
+    return element.handleCreate(ref, build);
   }
 }
-
-// ignore_for_file: type=lint
-// ignore_for_file: subtype_of_sealed_class, invalid_use_of_internal_member, invalid_use_of_visible_for_testing_member, deprecated_member_use_from_same_package

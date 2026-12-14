@@ -12,10 +12,12 @@ include: package:flutter_lints/flutter.yaml
 analyzer:
   errors:
     body_might_complete_normally_nullable: ignore
-  plugins:
-    - custom_lint
+  #plugins:
+  #  - custom_lint
   exclude:
     - "**/*.g.dart"
+    - build/**
+    - android/**
 
 formatter:
   trailing_commas: preserve

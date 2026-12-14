@@ -6,13 +6,16 @@ part of 'login_view_model.dart';
 // RiverpodGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
+// ignore_for_file: type=lint, type=warning
+
 @ProviderFor(loginViewModel)
-const loginViewModelProvider = LoginViewModelProvider._();
+final loginViewModelProvider = LoginViewModelProvider._();
 
 final class LoginViewModelProvider
     extends $FunctionalProvider<LoginViewModel, LoginViewModel, LoginViewModel>
     with $Provider<LoginViewModel> {
-  const LoginViewModelProvider._()
+  LoginViewModelProvider._()
     : super(
         from: null,
         argument: null,
@@ -46,6 +49,3 @@ final class LoginViewModelProvider
 }
 
 String _$loginViewModelHash() => r'8de5261c532cb239dc4dc5c6c74b8917915c35d6';
-
-// ignore_for_file: type=lint
-// ignore_for_file: subtype_of_sealed_class, invalid_use_of_internal_member, invalid_use_of_visible_for_testing_member, deprecated_member_use_from_same_package

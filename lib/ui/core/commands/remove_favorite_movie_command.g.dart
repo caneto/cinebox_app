@@ -6,12 +6,15 @@ part of 'remove_favorite_movie_command.dart';
 // RiverpodGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
+// ignore_for_file: type=lint, type=warning
+
 @ProviderFor(RemoveFavoriteMovieCommand)
-const removeFavoriteMovieCommandProvider = RemoveFavoriteMovieCommandFamily._();
+final removeFavoriteMovieCommandProvider = RemoveFavoriteMovieCommandFamily._();
 
 final class RemoveFavoriteMovieCommandProvider
     extends $NotifierProvider<RemoveFavoriteMovieCommand, AsyncValue<int>> {
-  const RemoveFavoriteMovieCommandProvider._({
+  RemoveFavoriteMovieCommandProvider._({
     required RemoveFavoriteMovieCommandFamily super.from,
     required (Key, int) super.argument,
   }) : super(
@@ -68,7 +71,7 @@ final class RemoveFavoriteMovieCommandFamily extends $Family
           AsyncValue<int>,
           (Key, int)
         > {
-  const RemoveFavoriteMovieCommandFamily._()
+  RemoveFavoriteMovieCommandFamily._()
     : super(
         retry: null,
         name: r'removeFavoriteMovieCommandProvider',
@@ -95,8 +98,7 @@ abstract class _$RemoveFavoriteMovieCommand extends $Notifier<AsyncValue<int>> {
   AsyncValue<int> build(Key key, int movieId);
   @$mustCallSuper
   @override
-  void runBuild() {
-    final created = build(_$args.$1, _$args.$2);
+  WhenComplete runBuild() {
     final ref = this.ref as $Ref<AsyncValue<int>, AsyncValue<int>>;
     final element =
         ref.element
@@ -106,9 +108,6 @@ abstract class _$RemoveFavoriteMovieCommand extends $Notifier<AsyncValue<int>> {
               Object?,
               Object?
             >;
-    element.handleValue(ref, created);
+    return element.handleCreate(ref, () => build(_$args.$1, _$args.$2));
   }
 }
-
-// ignore_for_file: type=lint
-// ignore_for_file: subtype_of_sealed_class, invalid_use_of_internal_member, invalid_use_of_visible_for_testing_member, deprecated_member_use_from_same_package

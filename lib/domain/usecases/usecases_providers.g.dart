@@ -6,8 +6,11 @@ part of 'usecases_providers.dart';
 // RiverpodGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
+// ignore_for_file: type=lint, type=warning
+
 @ProviderFor(getMoviesByCategoryUsecase)
-const getMoviesByCategoryUsecaseProvider =
+final getMoviesByCategoryUsecaseProvider =
     GetMoviesByCategoryUsecaseProvider._();
 
 final class GetMoviesByCategoryUsecaseProvider
@@ -18,7 +21,7 @@ final class GetMoviesByCategoryUsecaseProvider
           GetMoviesByCategoryUsecase
         >
     with $Provider<GetMoviesByCategoryUsecase> {
-  const GetMoviesByCategoryUsecaseProvider._()
+  GetMoviesByCategoryUsecaseProvider._()
     : super(
         from: null,
         argument: null,
@@ -56,7 +59,7 @@ String _$getMoviesByCategoryUsecaseHash() =>
     r'84e67e1ae090f69afae985bbefd12e0e68cf6526';
 
 @ProviderFor(getMoviesByGenreUsecase)
-const getMoviesByGenreUsecaseProvider = GetMoviesByGenreUsecaseProvider._();
+final getMoviesByGenreUsecaseProvider = GetMoviesByGenreUsecaseProvider._();
 
 final class GetMoviesByGenreUsecaseProvider
     extends
@@ -66,7 +69,7 @@ final class GetMoviesByGenreUsecaseProvider
           GetMoviesByGenreUsecase
         >
     with $Provider<GetMoviesByGenreUsecase> {
-  const GetMoviesByGenreUsecaseProvider._()
+  GetMoviesByGenreUsecaseProvider._()
     : super(
         from: null,
         argument: null,
@@ -104,7 +107,7 @@ String _$getMoviesByGenreUsecaseHash() =>
     r'5419f64eba3aaae92a1ed94c05569c9a008b9248';
 
 @ProviderFor(getMoviesByNameUsecase)
-const getMoviesByNameUsecaseProvider = GetMoviesByNameUsecaseProvider._();
+final getMoviesByNameUsecaseProvider = GetMoviesByNameUsecaseProvider._();
 
 final class GetMoviesByNameUsecaseProvider
     extends
@@ -114,7 +117,7 @@ final class GetMoviesByNameUsecaseProvider
           GetMoviesByNameUsecase
         >
     with $Provider<GetMoviesByNameUsecase> {
-  const GetMoviesByNameUsecaseProvider._()
+  GetMoviesByNameUsecaseProvider._()
     : super(
         from: null,
         argument: null,
@@ -150,6 +153,3 @@ final class GetMoviesByNameUsecaseProvider
 
 String _$getMoviesByNameUsecaseHash() =>
     r'c110ec00a5e3ed71d949ce9f03b95b2c70353317';
-
-// ignore_for_file: type=lint
-// ignore_for_file: subtype_of_sealed_class, invalid_use_of_internal_member, invalid_use_of_visible_for_testing_member, deprecated_member_use_from_same_package

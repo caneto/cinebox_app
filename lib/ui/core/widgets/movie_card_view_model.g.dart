@@ -6,12 +6,15 @@ part of 'movie_card_view_model.dart';
 // RiverpodGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
+// ignore_for_file: type=lint, type=warning
+
 @ProviderFor(MovieCardViewModel)
-const movieCardViewModelProvider = MovieCardViewModelFamily._();
+final movieCardViewModelProvider = MovieCardViewModelFamily._();
 
 final class MovieCardViewModelProvider
     extends $NotifierProvider<MovieCardViewModel, void> {
-  const MovieCardViewModelProvider._({
+  MovieCardViewModelProvider._({
     required MovieCardViewModelFamily super.from,
     required (Key, int) super.argument,
   }) : super(
@@ -61,7 +64,7 @@ String _$movieCardViewModelHash() =>
 final class MovieCardViewModelFamily extends $Family
     with
         $ClassFamilyOverride<MovieCardViewModel, void, void, void, (Key, int)> {
-  const MovieCardViewModelFamily._()
+  MovieCardViewModelFamily._()
     : super(
         retry: null,
         name: r'movieCardViewModelProvider',
@@ -85,8 +88,7 @@ abstract class _$MovieCardViewModel extends $Notifier<void> {
   void build(Key key, int movieId);
   @$mustCallSuper
   @override
-  void runBuild() {
-    build(_$args.$1, _$args.$2);
+  WhenComplete runBuild() {
     final ref = this.ref as $Ref<void, void>;
     final element =
         ref.element
@@ -96,9 +98,6 @@ abstract class _$MovieCardViewModel extends $Notifier<void> {
               Object?,
               Object?
             >;
-    element.handleValue(ref, null);
+    return element.handleCreate(ref, () => build(_$args.$1, _$args.$2));
   }
 }
-
-// ignore_for_file: type=lint
-// ignore_for_file: subtype_of_sealed_class, invalid_use_of_internal_member, invalid_use_of_visible_for_testing_member, deprecated_member_use_from_same_package

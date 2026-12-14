@@ -6,8 +6,11 @@ part of 'services_providers.dart';
 // RiverpodGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
+// ignore_for_file: type=lint, type=warning
+
 @ProviderFor(googleSignInService)
-const googleSignInServiceProvider = GoogleSignInServiceProvider._();
+final googleSignInServiceProvider = GoogleSignInServiceProvider._();
 
 final class GoogleSignInServiceProvider
     extends
@@ -17,7 +20,7 @@ final class GoogleSignInServiceProvider
           GoogleSigninService
         >
     with $Provider<GoogleSigninService> {
-  const GoogleSignInServiceProvider._()
+  GoogleSignInServiceProvider._()
     : super(
         from: null,
         argument: null,
@@ -55,7 +58,7 @@ String _$googleSignInServiceHash() =>
     r'96017f94fc014e44fb8cbb7f28d7f78ed7bb5abf';
 
 @ProviderFor(localStorageService)
-const localStorageServiceProvider = LocalStorageServiceProvider._();
+final localStorageServiceProvider = LocalStorageServiceProvider._();
 
 final class LocalStorageServiceProvider
     extends
@@ -65,7 +68,7 @@ final class LocalStorageServiceProvider
           LocalStorageService
         >
     with $Provider<LocalStorageService> {
-  const LocalStorageServiceProvider._()
+  LocalStorageServiceProvider._()
     : super(
         from: null,
         argument: null,
@@ -103,12 +106,12 @@ String _$localStorageServiceHash() =>
     r'6393dfa3b7044bce3761873180d69dc9438297b5';
 
 @ProviderFor(authService)
-const authServiceProvider = AuthServiceProvider._();
+final authServiceProvider = AuthServiceProvider._();
 
 final class AuthServiceProvider
     extends $FunctionalProvider<AuthService, AuthService, AuthService>
     with $Provider<AuthService> {
-  const AuthServiceProvider._()
+  AuthServiceProvider._()
     : super(
         from: null,
         argument: null,
@@ -144,12 +147,12 @@ final class AuthServiceProvider
 String _$authServiceHash() => r'31a8a9a10730e10286fb81ccf5021779585ae9b4';
 
 @ProviderFor(tmdbService)
-const tmdbServiceProvider = TmdbServiceProvider._();
+final tmdbServiceProvider = TmdbServiceProvider._();
 
 final class TmdbServiceProvider
     extends $FunctionalProvider<TmdbService, TmdbService, TmdbService>
     with $Provider<TmdbService> {
-  const TmdbServiceProvider._()
+  TmdbServiceProvider._()
     : super(
         from: null,
         argument: null,
@@ -185,12 +188,12 @@ final class TmdbServiceProvider
 String _$tmdbServiceHash() => r'4d67db2929abb71234d482e083f507f1fce67715';
 
 @ProviderFor(moviesService)
-const moviesServiceProvider = MoviesServiceProvider._();
+final moviesServiceProvider = MoviesServiceProvider._();
 
 final class MoviesServiceProvider
     extends $FunctionalProvider<MoviesService, MoviesService, MoviesService>
     with $Provider<MoviesService> {
-  const MoviesServiceProvider._()
+  MoviesServiceProvider._()
     : super(
         from: null,
         argument: null,
@@ -224,6 +227,3 @@ final class MoviesServiceProvider
 }
 
 String _$moviesServiceHash() => r'e648edbbe040d62aff98904732e727d3cf49b9fb';
-
-// ignore_for_file: type=lint
-// ignore_for_file: subtype_of_sealed_class, invalid_use_of_internal_member, invalid_use_of_visible_for_testing_member, deprecated_member_use_from_same_package

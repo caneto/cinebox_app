@@ -6,13 +6,16 @@ part of 'repositories_providers.dart';
 // RiverpodGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
+// ignore_for_file: type=lint, type=warning
+
 @ProviderFor(authRepository)
-const authRepositoryProvider = AuthRepositoryProvider._();
+final authRepositoryProvider = AuthRepositoryProvider._();
 
 final class AuthRepositoryProvider
     extends $FunctionalProvider<AuthRepository, AuthRepository, AuthRepository>
     with $Provider<AuthRepository> {
-  const AuthRepositoryProvider._()
+  AuthRepositoryProvider._()
     : super(
         from: null,
         argument: null,
@@ -48,12 +51,12 @@ final class AuthRepositoryProvider
 String _$authRepositoryHash() => r'd948369152c51a69ccd27ebef356a0611ffd7e1a';
 
 @ProviderFor(tmdbRepository)
-const tmdbRepositoryProvider = TmdbRepositoryProvider._();
+final tmdbRepositoryProvider = TmdbRepositoryProvider._();
 
 final class TmdbRepositoryProvider
     extends $FunctionalProvider<TmdbRepository, TmdbRepository, TmdbRepository>
     with $Provider<TmdbRepository> {
-  const TmdbRepositoryProvider._()
+  TmdbRepositoryProvider._()
     : super(
         from: null,
         argument: null,
@@ -89,7 +92,7 @@ final class TmdbRepositoryProvider
 String _$tmdbRepositoryHash() => r'8575399c7b57ab3c8330cd3256b551933ec80bd2';
 
 @ProviderFor(moviesRepository)
-const moviesRepositoryProvider = MoviesRepositoryProvider._();
+final moviesRepositoryProvider = MoviesRepositoryProvider._();
 
 final class MoviesRepositoryProvider
     extends
@@ -99,7 +102,7 @@ final class MoviesRepositoryProvider
           MoviesRepository
         >
     with $Provider<MoviesRepository> {
-  const MoviesRepositoryProvider._()
+  MoviesRepositoryProvider._()
     : super(
         from: null,
         argument: null,
@@ -133,6 +136,3 @@ final class MoviesRepositoryProvider
 }
 
 String _$moviesRepositoryHash() => r'85464391db2170ba92b8b048c5ed6c8866a7b5ea';
-
-// ignore_for_file: type=lint
-// ignore_for_file: subtype_of_sealed_class, invalid_use_of_internal_member, invalid_use_of_visible_for_testing_member, deprecated_member_use_from_same_package

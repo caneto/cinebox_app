@@ -6,12 +6,15 @@ part of 'get_genres_command.dart';
 // RiverpodGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
+// ignore_for_file: type=lint, type=warning
+
 @ProviderFor(GetGenresCommand)
-const getGenresCommandProvider = GetGenresCommandProvider._();
+final getGenresCommandProvider = GetGenresCommandProvider._();
 
 final class GetGenresCommandProvider
     extends $AsyncNotifierProvider<GetGenresCommand, List<Genre>> {
-  const GetGenresCommandProvider._()
+  GetGenresCommandProvider._()
     : super(
         from: null,
         argument: null,
@@ -36,8 +39,7 @@ abstract class _$GetGenresCommand extends $AsyncNotifier<List<Genre>> {
   FutureOr<List<Genre>> build();
   @$mustCallSuper
   @override
-  void runBuild() {
-    final created = build();
+  WhenComplete runBuild() {
     final ref = this.ref as $Ref<AsyncValue<List<Genre>>, List<Genre>>;
     final element =
         ref.element
@@ -47,9 +49,6 @@ abstract class _$GetGenresCommand extends $AsyncNotifier<List<Genre>> {
               Object?,
               Object?
             >;
-    element.handleValue(ref, created);
+    return element.handleCreate(ref, build);
   }
 }
-
-// ignore_for_file: type=lint
-// ignore_for_file: subtype_of_sealed_class, invalid_use_of_internal_member, invalid_use_of_visible_for_testing_member, deprecated_member_use_from_same_package

@@ -6,8 +6,11 @@ part of 'get_favorites_command.dart';
 // RiverpodGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
+// ignore_for_file: type=lint, type=warning
+
 @ProviderFor(GetFavoritesCommand)
-const getFavoritesCommandProvider = GetFavoritesCommandProvider._();
+final getFavoritesCommandProvider = GetFavoritesCommandProvider._();
 
 final class GetFavoritesCommandProvider
     extends
@@ -15,7 +18,7 @@ final class GetFavoritesCommandProvider
           GetFavoritesCommand,
           AsyncValue<List<FavoriteMovie>>
         > {
-  const GetFavoritesCommandProvider._()
+  GetFavoritesCommandProvider._()
     : super(
         from: null,
         argument: null,
@@ -52,8 +55,7 @@ abstract class _$GetFavoritesCommand
   AsyncValue<List<FavoriteMovie>> build();
   @$mustCallSuper
   @override
-  void runBuild() {
-    final created = build();
+  WhenComplete runBuild() {
     final ref =
         this.ref
             as $Ref<
@@ -71,9 +73,6 @@ abstract class _$GetFavoritesCommand
               Object?,
               Object?
             >;
-    element.handleValue(ref, created);
+    return element.handleCreate(ref, build);
   }
 }
-
-// ignore_for_file: type=lint
-// ignore_for_file: subtype_of_sealed_class, invalid_use_of_internal_member, invalid_use_of_visible_for_testing_member, deprecated_member_use_from_same_package

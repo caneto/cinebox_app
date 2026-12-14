@@ -17,13 +17,21 @@ class _MovieTrailerState extends State<MovieTrailer> {
   @override
   void initState() {
     super.initState();
-    _controller = YoutubePlayerController(
-      initialVideoId: widget.videoId,
-      flags: YoutubePlayerFlags(
-        autoPlay: true,
+    _controller = YoutubePlayerController.fromVideoId(
+      videoId: widget.videoId,
+      autoPlay: true,
+      params: const YoutubePlayerParams(
+        showControls: true,
         mute: false,
+        showFullscreenButton: true,
       ),
     );
+  }
+
+  @override
+  void dispose() {
+    _controller.close();
+    super.dispose();
   }
 
   @override
@@ -52,7 +60,7 @@ class _MovieTrailerState extends State<MovieTrailer> {
                   alignment: Alignment.center,
                   children: [
                     Image.network(
-                      YoutubePlayer.getThumbnail(
+                      YoutubePlayerController.getThumbnail(
                         videoId: widget.videoId,
                         quality: ThumbnailQuality.medium,
                       ),
@@ -70,7 +78,6 @@ class _MovieTrailerState extends State<MovieTrailer> {
             ),
           ),
         ),
-        // ,
       ],
     );
   }

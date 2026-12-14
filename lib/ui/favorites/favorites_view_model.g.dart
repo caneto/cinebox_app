@@ -6,8 +6,11 @@ part of 'favorites_view_model.dart';
 // RiverpodGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
+// ignore_for_file: type=lint, type=warning
+
 @ProviderFor(favoritesViewModel)
-const favoritesViewModelProvider = FavoritesViewModelProvider._();
+final favoritesViewModelProvider = FavoritesViewModelProvider._();
 
 final class FavoritesViewModelProvider
     extends
@@ -17,7 +20,7 @@ final class FavoritesViewModelProvider
           FavoritesViewModel
         >
     with $Provider<FavoritesViewModel> {
-  const FavoritesViewModelProvider._()
+  FavoritesViewModelProvider._()
     : super(
         from: null,
         argument: null,
@@ -53,6 +56,3 @@ final class FavoritesViewModelProvider
 
 String _$favoritesViewModelHash() =>
     r'0eb9413920a040d27aa87e33b95d764b4b471d5c';
-
-// ignore_for_file: type=lint
-// ignore_for_file: subtype_of_sealed_class, invalid_use_of_internal_member, invalid_use_of_visible_for_testing_member, deprecated_member_use_from_same_package
